@@ -1,29 +1,13 @@
-# 🚗 VEHICLE EXPLORER
+#  VEHICLE EXPLORER
 
 Aplicación web construida con **React** + **Three.js** que consume la API pública de **NHTSA (National Highway Traffic Safety Administration)** del Departamento de Transporte de EE.UU. Permite explorar marcas, modelos y especificaciones de vehículos con una experiencia 3D interactiva.
 
 ---
 
-## 🎯 Criterios de evaluación cubiertos
-
-| Criterio | Estado |
-|---|---|
-| ✅ React (v18) | Cumplido |
-| ✅ API pública real (NHTSA vPIC) | Cumplido |
-| ✅ Visualización en tarjetas con paginación | Cumplido |
-| ✅ Elemento 3D con Three.js + React Three Fiber | Cumplido |
-| ✅ Diseño visual trabajado y responsive | +0.5 |
-| ✅ 3D avanzado: animaciones, interacción, OrbitControls, Float, Sparkles | +0.5 |
-| ✅ Filtros, búsqueda y paginación | +0.3 |
-| ✅ Estados de carga y error | +0.3 |
-| ✅ Listo para despliegue en Vercel | +0.2 |
-| ✅ localStorage como caché de respuestas API | +0.2 |
-
-**Total máximo posible: 5.0**
 
 ---
 
-## 🌐 API utilizada
+##  API utilizada
 
 **NHTSA vPIC API** — National Highway Traffic Safety Administration  
 URL base: `https://vpic.nhtsa.dot.gov/api/vehicles`
@@ -43,7 +27,7 @@ GET /GetModelsForMakeYear/make/{make}/modelyear/{year}?format=json
 
 ---
 
-## 🧊 Elemento 3D
+##  Elemento 3D
 
 Auto 3D construido **100% con geometrías procedurales de Three.js** (sin modelos externos):
 
@@ -62,21 +46,21 @@ Librerías 3D:
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
-- 🔍 **Búsqueda** por nombre de marca (texto libre)
-- 📅 **Filtro por año** (1990–2024)
-- ⭐ **Marcas populares** con acceso rápido (20 marcas)
-- 📄 **Paginación** de resultados (20 por página)
-- 🖱️ **Modal de detalle** al hacer clic en una tarjeta
-- 💾 **Caché en localStorage** (24h) para reducir peticiones
-- ⚡ **Estados de carga, error y vacío** manejados
-- 📱 **Diseño responsive** (mobile, tablet, desktop)
-- 🎨 **Color dinámico** del auto 3D según la marca
+-  **Búsqueda** por nombre de marca (texto libre)
+-  **Filtro por año** (1990–2024)
+- **Marcas populares** con acceso rápido (20 marcas)
+-  **Paginación** de resultados (20 por página)
+-  **Modal de detalle** al hacer clic en una tarjeta
+-  **Caché en localStorage** (24h) para reducir peticiones
+-  **Estados de carga, error y vacío** manejados
+-  **Diseño responsive** (mobile, tablet, desktop)
+-  **Color dinámico** del auto 3D según la marca
 
 ---
 
-## 🚀 Cómo ejecutarlo
+##  Cómo ejecutarlo
 
 ### Requisitos
 - Node.js 16+ 
@@ -118,7 +102,7 @@ El archivo `vercel.json` ya está configurado.
 
 ---
 
-## 🗂️ Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 vehicle-explorer/
@@ -149,7 +133,7 @@ vehicle-explorer/
 
 ---
 
-## 🎨 Stack tecnológico
+##  Stack tecnológico
 
 | Tecnología | Uso |
 |---|---|
@@ -164,6 +148,6 @@ vehicle-explorer/
 
 ---
 
-## 👨‍💻 Autores
+##  Autores
 
 Proyecto desarrollado para **Parcial 2 — 2026**
