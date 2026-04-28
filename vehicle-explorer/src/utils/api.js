@@ -64,5 +64,40 @@ export const POPULAR_MAKES = [
   'Nissan', 'Jeep', 'Dodge', 'Tesla', 'Porsche',
   'Ferrari', 'Lamborghini', 'Mazda', 'Subaru', 'Kia', 'Lexus'
 ];
+// Obtener años disponibles con safety ratings
+export async function getModelYears() {
+  const res = await fetch('https://api.nhtsa.gov/SafetyRatings');
+  const json = await res.json();
+  return json.Results || [];
+}
 
+// Obtener safety ratings por marca, modelo y año
+export async function getSafetyRatings(make, model, year) {
+  const cacheKey = `safety_${make}_${model}_${year}`;
+  const cached = cacheGet(cacheKey);
+  if (cached) return cached;
+
+  const url = `https://api.nhtsa.gov/SafetyRatings/modelyear/${year}/make/${encodeURIComponent(make)}/model/${encodeURIComponent(model)}`;
+  const res = await fetch(url);
+  if (!res.ok) return [];
+  const json = await res.json();
+  const results = json.Results || [];
+  cacheSet(cacheKey, results);
+  return results;
+}
+
+// Obtener recalls por marca, modelo y año
+export async function getRecalls(make, model, year) {
+  const cacheKey = `recalls_${make}_${model}_${year}`;
+  const cached = cacheGet(cacheKey);
+  if (cached) return cached;
+
+  const url = `https://api.nhtsa.gov/recalls/recallsByVehicle?make=${encodeURIComponent(make)}&model=${encodeURIComponent(model)}&modelYear=${year}`;
+  const res = await fetch(url);
+  if (!res.ok) return [];
+  const json = await res.json();
+  const results = json.results || [];
+  cacheSet(cacheKey, results);
+  return results;
+}
 export const YEARS = Array.from({ length: 35 }, (_, i) => 2024 - i);
