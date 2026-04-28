@@ -23,7 +23,6 @@ export default function Hero() {
       position: 'relative',
       overflow: 'hidden',
     }}>
-      {/* Background glow */}
       <div style={{
         position: 'absolute', top: '20%', left: '45%',
         width: 600, height: 600,
@@ -32,7 +31,7 @@ export default function Hero() {
         transition: 'background 0.6s ease',
       }} />
 
-      {/* Grid lines decoration */}
+      
       <div style={{
         position: 'absolute', inset: 0, pointerEvents: 'none',
         backgroundImage: `
@@ -42,7 +41,6 @@ export default function Hero() {
         backgroundSize: '60px 60px',
       }} />
 
-      {/* Left — Text */}
       <div style={{ position: 'relative', zIndex: 2 }}>
         <div style={{
           display: 'inline-flex', alignItems: 'center', gap: '8px',
@@ -84,7 +82,6 @@ export default function Hero() {
           con datos oficiales del gobierno de EE.UU. Filtra, busca y explora en 3D.
         </p>
 
-        {/* Color picker */}
         <div style={{ animation: 'fadeInUp 0.6s 0.3s ease both' }}>
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'var(--text3)', marginBottom: '0.75rem' }}>
             COLOR DEL AUTO
@@ -133,7 +130,6 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Right — 3D Car */}
       <div style={{
         position: 'relative', zIndex: 2,
         animation: 'fadeIn 1s 0.3s ease both',
@@ -148,7 +144,6 @@ export default function Hero() {
         </p>
       </div>
 
-      {/* Responsive styles */}
       <style>{`
         @media (max-width: 768px) {
           section { grid-template-columns: 1fr !important; padding: 80px 1.5rem 2rem !important; }

@@ -67,7 +67,6 @@ export default function SearchBar({ onSearch, loading }) {
             />
           </div>
 
-          {/* Year select */}
           <div style={{ minWidth: 130 }}>
             <label style={labelStyle}>AÑO (OPCIONAL)</label>
             <select
@@ -82,7 +81,6 @@ export default function SearchBar({ onSearch, loading }) {
             </select>
           </div>
 
-          {/* Submit */}
           <button type="submit" disabled={loading}
             style={{
               background: loading ? 'var(--surface2)' : 'var(--accent)',
@@ -107,7 +105,6 @@ export default function SearchBar({ onSearch, loading }) {
         </div>
       </form>
 
-      {/* Popular makes */}
       <div style={{ marginTop: '1.5rem' }}>
         <p style={{ ...labelStyle, marginBottom: '0.75rem' }}>MARCAS POPULARES</p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
