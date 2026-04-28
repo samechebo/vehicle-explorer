@@ -88,19 +88,6 @@ La app abre en `http://localhost:3000`
 npm run build
 ```
 
----
-
-## ☁️ Despliegue en Vercel
-
-1. Subir el proyecto a GitHub
-2. Ir a [vercel.com](https://vercel.com) → **New Project**
-3. Importar el repositorio
-4. Framework: **Create React App** (se detecta automáticamente)
-5. Click en **Deploy**
-
-El archivo `vercel.json` ya está configurado.
-
----
 
 ##  Estructura del proyecto
 
