@@ -5,6 +5,12 @@ Aplicación web construida con **React** + **Three.js** que consume la API públ
 ---
 
 
+<<<<<<< HEAD
+=======
+---
+
+##  API utilizada
+>>>>>>> b3d2eedf8892992b8beedaa1e74c0049d835338f
 
 ##  API utilizada
 np
@@ -26,7 +32,7 @@ GET /GetModelsForMakeYear/make/{make}/modelyear/{year}?format=json
 
 ---
 
-## 🧊 Elemento 3D
+##  Elemento 3D
 
 Auto 3D construido **100% con geometrías procedurales de Three.js** (sin modelos externos):
 
@@ -49,7 +55,11 @@ Librerías 3D:
 
 -  **Búsqueda** por nombre de marca (texto libre)
 -  **Filtro por año** (1990–2024)
+<<<<<<< HEAD
 -  **Marcas populares** con acceso rápido (20 marcas)
+=======
+- **Marcas populares** con acceso rápido (20 marcas)
+>>>>>>> b3d2eedf8892992b8beedaa1e74c0049d835338f
 -  **Paginación** de resultados (20 por página)
 -  **Modal de detalle** al hacer clic en una tarjeta
 -  **Caché en localStorage** (24h) para reducir peticiones
@@ -59,7 +69,7 @@ Librerías 3D:
 
 ---
 
-## 🚀 Cómo ejecutarlo
+##  Cómo ejecutarlo
 
 ### Requisitos
 - Node.js 16+ 
@@ -87,21 +97,8 @@ La app abre en `http://localhost:3000`
 npm run build
 ```
 
----
 
-## ☁️ Despliegue en Vercel
-
-1. Subir el proyecto a GitHub
-2. Ir a [vercel.com](https://vercel.com) → **New Project**
-3. Importar el repositorio
-4. Framework: **Create React App** (se detecta automáticamente)
-5. Click en **Deploy**
-
-El archivo `vercel.json` ya está configurado.
-
----
-
-## 🗂️ Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 vehicle-explorer/
@@ -132,7 +129,7 @@ vehicle-explorer/
 
 ---
 
-## 🎨 Stack tecnológico
+##  Stack tecnológico
 
 | Tecnología | Uso |
 |---|---|
@@ -147,6 +144,6 @@ vehicle-explorer/
 
 ---
 
-## 👨‍💻 Autores
+##  Autores
 
 Proyecto desarrollado para **Parcial 2 — 2026**
