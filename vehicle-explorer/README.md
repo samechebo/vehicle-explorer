@@ -1,4 +1,4 @@
-# 🚗 VEHICLE EXPLORER
+#  VEHICLE EXPLORER
 
 Aplicación web construida con **React** + **Three.js** que consume la API pública de **NHTSA (National Highway Traffic Safety Administration)** del Departamento de Transporte de EE.UU. Permite explorar marcas, modelos y especificaciones de vehículos con una experiencia 3D interactiva.
 
@@ -6,8 +6,8 @@ Aplicación web construida con **React** + **Three.js** que consume la API públ
 
 
 
-## 🌐 API utilizada
-
+##  API utilizada
+np
 **NHTSA vPIC API** — National Highway Traffic Safety Administration  
 URL base: `https://vpic.nhtsa.dot.gov/api/vehicles`
 
