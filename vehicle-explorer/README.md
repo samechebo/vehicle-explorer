@@ -5,15 +5,10 @@ Aplicación web construida con **React** + **Three.js** que consume la API públ
 ---
 
 
-<<<<<<< HEAD
-=======
 ---
 
 ##  API utilizada
->>>>>>> b3d2eedf8892992b8beedaa1e74c0049d835338f
 
-##  API utilizada
-np
 **NHTSA vPIC API** — National Highway Traffic Safety Administration  
 URL base: `https://vpic.nhtsa.dot.gov/api/vehicles`
 
@@ -55,11 +50,7 @@ Librerías 3D:
 
 -  **Búsqueda** por nombre de marca (texto libre)
 -  **Filtro por año** (1990–2024)
-<<<<<<< HEAD
--  **Marcas populares** con acceso rápido (20 marcas)
-=======
 - **Marcas populares** con acceso rápido (20 marcas)
->>>>>>> b3d2eedf8892992b8beedaa1e74c0049d835338f
 -  **Paginación** de resultados (20 por página)
 -  **Modal de detalle** al hacer clic en una tarjeta
 -  **Caché en localStorage** (24h) para reducir peticiones
